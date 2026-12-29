@@ -1,0 +1,24 @@
+{
+  "name": "個人品牌官網與視覺化 CMS 體驗版",
+  "short_name": "個人品牌 Demo",
+  "description": "可自由客製的個人品牌官方網站、3D 互動數位名片與視覺化 CMS 後台體驗範本。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf8f4",
+  "theme_color": "#1f6b63",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

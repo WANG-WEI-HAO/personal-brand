@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>個人品牌官網｜互動體驗示範版</title>
+  <meta name="description" content="可自由客製的個人品牌官方網站、3D 互動數位名片與視覺化 CMS 後台體驗範本，支援一鍵套用模擬示範資料或從零開始填寫。" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#1f6b63" />
+
+  <!-- Open Graph 分享預覽標籤 -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://wang-wei-hao.github.io/personal-brand/" />
+  <meta property="og:title" content="個人品牌官網｜視覺化 CMS 與 3D 數位名片體驗版" />
+  <meta property="og:description" content="免登入即可直接試玩：前台響應式官網、3D 互動數位名片、拖曳排序 CMS 後台與網站分析儀表板。" />
+  <meta property="og:image" content="https://wang-wei-hao.github.io/personal-brand/assets/icon-512.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="assets/icon-192.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/public.css" />
+  <noscript><style>#site-loader{display:none!important;}</style></noscript>
+</head>
+<body>
+  <div id="site-loader" class="site-loader loader-style-orbit loader-bg-brand-dark" aria-hidden="true"></div>
+  <script>
+    try {
+      var ua = navigator.userAgent || "";
+      var isBot = /bot|googlebot|google-inspectiontool|adsbot|bingbot|crawler|spider|slurp|duckduckbot|baiduspider|yandex|facebookexternalhit|twitterbot|line-poker|linkedinbot|lighthouse|pagespeed|chrome-lighthouse/i.test(ua);
+      var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var d = JSON.parse(localStorage.getItem("personal_brand_cms_draft") || "null");
+      var ld = d && d.theme && d.theme.loader;
+      if (isBot || reducedMotion || !ld || ld.enabled === false || ld.style === "none") {
+        var el = document.getElementById("site-loader");
+        if (el) el.remove();
+      }
+    } catch (e) {}
+  </script>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark">
+        <span>您的品牌</span>
+        <span class="brand-en">Personal Brand</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" type="button" aria-label="開啟選單" aria-expanded="false">☰</button>
+      <nav id="site-nav" class="site-nav" aria-label="主導覽列">
+        <a href="#about">關於我</a>
+        <a href="#expertise">專業領域</a>
+        <a href="#projects">代表作品</a>
+        <a href="#credentials">學經歷與認證</a>
+        <a href="#cooperation-section">合作流程</a>
+        <a href="#contact">聯絡合作</a>
+      </nav>
+    </div>
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="top">
+    <section id="hero-section" class="hero"></section>
+    <section id="about" class="section"></section>
+    <section id="expertise" class="section section-alt"></section>
+    <section id="projects" class="section"></section>
+    <section id="trust-section" class="section section-alt"></section>
+    <section id="credentials" class="section"></section>
+    <section id="philosophy-section" class="section philosophy-section"></section>
+    <section id="cooperation-section" class="section section-alt"></section>
+    <section id="contact" class="section"></section>
+  </main>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="回到頂部" title="回到頂部">↑</button>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Personal Brand Demo · <span id="app-version">v1.0.0</span></p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js?v=1.0.0"></script>
+</body>
+</html>
